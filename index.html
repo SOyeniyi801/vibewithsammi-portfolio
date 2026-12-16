@@ -45,15 +45,30 @@
       <nav class="site-nav" aria-label="Main navigation">
         <div class="nav-shell">
           <div class="nav-panel" id="mainNav">
-            <a href="index.html" class="nav-link active"> Home </a>
-
-            <a href="ugc.html" class="nav-link"> Brand Work </a>
-
-            <a href="content.html" class="nav-link"> Content </a>
-
-            <a href="services.html" class="nav-link"> Work With Me </a>
+            <a href="index.html" class="nav-link active" aria-current="page"> Home </a>
 
             <a href="about.html" class="nav-link"> About </a>
+
+            <div class="nav-dropdown">
+              <button
+                class="nav-link recent-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="recentWorkMenu"
+              >
+                Recent Work
+
+                <span class="nav-arrow">⌄</span>
+              </button>
+
+              <div class="recent-dropdown" id="recentWorkMenu">
+                <a href="brand-work.html"> Brand Work </a>
+
+                <a href="content.html"> My Content </a>
+              </div>
+            </div>
+
+            <a href="services.html" class="nav-link"> Work With Me </a>
 
             <a href="media-kit.html" class="nav-link"> Media Kit </a>
 
@@ -468,6 +483,7 @@
                 <img
                   src="assets/images/vibewithsammi-brand-partnerships.png"
                   alt="Sammi filming brand content"
+                  
                 />
               </div>
 
@@ -538,7 +554,7 @@
 
                 <!-- Swap this link for the BTS video once it's live -->
                 <a
-                  href="https://www.youtube.com/watch?v=Qq0_uA3ZSvU"
+                  href="https://www.youtube.com/@vibewithsammi"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="xp-button"
@@ -556,58 +572,58 @@
          ON CAMERA REEL
     ========================== -->
 
-    <section class="reel-section" id="on-camera">
-      <div class="home-section-shell reel-layout">
-        <div class="reel-copy">
-          <span class="section-eyebrow"> ON_CAMERA_REEL.MP4 </span>
+      <section class="reel-section" id="on-camera">
+        <div class="home-section-shell reel-layout">
+          <div class="reel-copy">
+            <span class="section-eyebrow"> ON_CAMERA_REEL.MP4 </span>
 
-          <h2>
-            PUT A MIC<br />
-            IN MY HAND.
-          </h2>
+            <h2>
+              PUT A MIC<br />
+              IN MY HAND.
+            </h2>
 
-          <p>
-            I'll talk to anyone. Event coverage, guest interviews and recaps.
-            I'm as comfortable in front of the camera as I am behind it.
-          </p>
+            <p>
+              I'll talk to anyone. Event coverage, guest interviews and recaps.
+              I'm as comfortable in front of the camera as I am behind it.
+            </p>
 
-          <a href="contact.html" class="xp-button xp-button-dark">
-            BOOK EVENT COVERAGE
-            <span>→</span>
-          </a>
-        </div>
+            <a href="contact.html" class="xp-button xp-button-dark">
+              BOOK EVENT COVERAGE
+              <span>→</span>
+            </a>
+          </div>
 
-        <div class="xp-window reel-window">
-          <div class="xp-window-bar">
-            <span>gala_reel.mp4</span>
+          <div class="xp-window reel-window">
+            <div class="xp-window-bar">
+              <span>gala_reel.mp4</span>
 
-            <div class="xp-window-controls" aria-hidden="true">
-              <span>—</span>
+              <div class="xp-window-controls" aria-hidden="true">
+                <span>—</span>
 
-              <span>□</span>
+                <span>□</span>
 
-              <span>×</span>
+                <span>×</span>
+              </div>
             </div>
-          </div>
 
-          <div class="reel-screen">
-            <!-- Gala sizzle reel (YouTube) -->
-            <iframe
-              src="https://www.youtube.com/embed/LgTFvBcWExs?si=53RkyDDSc_N_UzM7"
-              title="Sammi on camera: gala guest interviews reel"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
-          </div>
+            <div class="reel-screen">
+              <!-- Gala sizzle reel (YouTube) -->
+              <iframe
+                src="https://www.youtube.com/embed/LgTFvBcWExs?si=NW3JDq_hKxgB_Hg2"
+                title="Sammi on camera: gala guest interviews reel"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
 
-          <p class="reel-caption">
-            Media correspondent · gala guest interviews
-          </p>
+            <p class="reel-caption">
+              Media correspondent · gala guest interviews
+            </p>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
       <!-- =========================
          RECENT COLLABS
@@ -646,7 +662,7 @@
               </div>
 
               <div class="collab-image">
-                <img src="assets/images/vibewithsammi - covers.png" alt="Still from Sammi's KEH ad" />
+                <img src="assets/images/vibewithsammi - covers.png" alt="Still from Sammi's KEH ad" class="collab-top" />
               </div>
 
               <div class="collab-copy">
@@ -675,8 +691,9 @@
 
               <div class="collab-image">
                 <img
-                  src="assets/images/render-two.png"
+                  src="assets/images/vibewithsammi-render-hero.jpg"
                   alt="Still from Sammi's RenderATL ambassador content"
+                  class="collab-top"
                 />
               </div>
 
@@ -711,6 +728,8 @@
                 <img
                   src="assets/images/jotform-promo.png"
                   alt="Still from Sammi's Jotform creator content"
+                  class="collab-top-small"
+                  
                 />
               </div>
 

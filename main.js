@@ -589,6 +589,7 @@ contentVideos.forEach((video) => {
 /* CONTENT LIBRARY FILTERS */
 const contentFilters = document.querySelectorAll(".content-filter");
 const contentCards = document.querySelectorAll(".content-card");
+const contentEmpty = document.querySelector(".content-empty");
 
 contentFilters.forEach((filter) => {
   filter.addEventListener("click", () => {
@@ -602,11 +603,23 @@ contentFilters.forEach((filter) => {
     filter.classList.add("active");
 
     // Filter cards
+    let visibleCount = 0;
+
     contentCards.forEach((card) => {
       const category = card.dataset.category;
       const shouldShow =
         selectedFilter === "all" || category === selectedFilter;
 
-        card.hidden = !shouldShow;    });
+      card.hidden = !shouldShow;
+
+      if (shouldShow) {
+        visibleCount += 1;
+      }
+    });
+
+    // Show "coming soon" when a category has no videos yet
+    if (contentEmpty) {
+      contentEmpty.hidden = visibleCount > 0;
+    }
   });
 });

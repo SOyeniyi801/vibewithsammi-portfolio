@@ -9,12 +9,11 @@
   >
   <link rel="icon" type="image/png" href="assets/favicon.png" />
 
-
-  <title>Contact | Vibe with Sammi</title>
+  <title>Book Me | Vibe with Sammi</title>
 
   <meta
     name="description"
-    content="Work with Sammi on UGC, brand content, video editing, event photography and behind-the-scenes content."
+    content="Book Sammi for photo and video brand content, on-camera event coverage and travel + hospitality partnerships. Atlanta-based, available to travel."
   >
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,7 +25,7 @@
   >
 
   <link rel="stylesheet" href="style.css">
-  <!-- Google tag (gtag.js) -->
+  <!-- Google tag -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6ZRJ0PF7Z5"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -39,25 +38,16 @@
 
 <body class="contact-page">
 
-  <!-- =========================================================
-       NAVIGATION
-  ========================================================== -->
+  <!-- NAV -->
 
   <nav class="site-nav" aria-label="Main navigation">
     <div class="nav-shell">
-
       <div class="nav-panel" id="mainNav">
+        <a href="index.html" class="nav-link"> Home </a>
 
-        <a href="index.html" class="nav-link">
-          Home
-        </a>
-
-        <a href="about.html" class="nav-link">
-          About
-        </a>
+        <a href="about.html" class="nav-link"> About </a>
 
         <div class="nav-dropdown">
-
           <button
             class="nav-link recent-trigger"
             type="button"
@@ -65,56 +55,40 @@
             aria-controls="recentWorkMenu"
           >
             Recent Work
+
             <span class="nav-arrow">⌄</span>
           </button>
 
-          <div
-            class="recent-dropdown"
-            id="recentWorkMenu"
-          >
-            <a href="content.html">
-              My Content
-            </a>
+          <div class="recent-dropdown" id="recentWorkMenu">
+            <a href="brand-work.html"> Brand Work </a>
 
-            <a href="ugc.html">
-              UGC + Brand Work
-            </a>
+            <a href="content.html"> My Content </a>
           </div>
-
         </div>
 
-        <a href="services.html" class="nav-link">
-          Rates + Services
-        </a>
+        <a href="services.html" class="nav-link"> Work With Me </a>
 
-        <a href="media-kit.html" class="nav-link">
-          Media Kit
-        </a>
+        <a href="media-kit.html" class="nav-link"> Media Kit </a>
 
-        <a href="contact.html" class="nav-link active">
-          Contact
-        </a>
-
+        <a href="contact.html" class="nav-link nav-cta active" aria-current="page"> Book Me </a>
       </div>
 
       <button
         class="menu-toggle"
         type="button"
-        aria-label="Toggle navigation"
-        aria-expanded="false"
+        aria-label="Open navigation"
         aria-controls="mainNav"
+        aria-expanded="false"
       >
         <span>ME</span>
+
         <span>NU</span>
       </button>
-
     </div>
   </nav>
 
 
-  <!-- =========================================================
-       MAIN
-  ========================================================== -->
+  <!-- MAIN -->
 
   <main class="contact-main">
 
@@ -124,9 +98,7 @@
 
         <div class="contact-hero-grid">
 
-          <!-- =========================
-               INTRO
-          ========================== -->
+          <!-- INTRO -->
 
           <div class="contact-intro">
 
@@ -140,19 +112,19 @@
             </h1>
 
             <p class="contact-lead">
-              Have a project in mind? Tell me what you're working on.
+              Got a campaign, an event or a stay in mind?
+              Tell me what you're working on.
             </p>
 
             <p class="contact-copy">
-              Whether you need content for your brand, an editor to bring
-              your footage together or someone to capture the moment,
-              send me the details and let's see what we can create.
+              Whether you need photo and video for your brand,
+              someone on camera at your event, or content from your
+              hotel or experience, send me the details and I'll get
+              back to you with ideas and a quote.
             </p>
 
 
-            <!-- =========================
-                 DIRECT CONTACT
-            ========================== -->
+            <!-- DIRECT CONTACT -->
 
             <div class="contact-details">
 
@@ -161,7 +133,7 @@
                   EMAIL
                 </span>
 
-                <a href="mailto:hello@vibewithsammi.com">
+                <a href="mailto:hello.vibewithsammi@gmail.com">
                   hello.vibewithsammi@gmail.com
                 </a>
               </div>
@@ -182,8 +154,18 @@
                 </span>
 
                 <span>
-                  Local + Remote Projects
+                  Local + Travel Projects
                 </span>
+              </div>
+
+              <div class="contact-detail">
+                <span class="contact-detail-label">
+                  RATES
+                </span>
+
+                <a href="services.html">
+                  See rates + services
+                </a>
               </div>
 
             </div>
@@ -191,9 +173,7 @@
           </div>
 
 
-          <!-- =========================
-               FORM WINDOW
-          ========================== -->
+          <!-- FORM WINDOW -->
 
           <div class="contact-window">
 
@@ -299,45 +279,37 @@
                   </label>
 
                   <select
-  id="project-type"
-  name="project_type"
-  required
->
-  <option value="" disabled selected>
-    Select a partnership type
-  </option>
+                    id="project-type"
+                    name="project_type"
+                    required
+                  >
+                    <option value="" disabled selected>
+                      Select one
+                    </option>
 
-  <option value="UGC Content">
-    UGC Content
-  </option>
+                    <option value="Photo and Video Content">
+                      Photo + Video Content
+                    </option>
 
-  <option value="Sponsored Content">
-    Sponsored Content
-  </option>
+                    <option value="On Camera Coverage">
+                      On-Camera Coverage
+                    </option>
 
-  <option value="Collab Post">
-    Collab Post
-  </option>
+                    <option value="Travel and Hospitality">
+                      Travel + Hospitality
+                    </option>
 
-  <option value="Brand Ambassador Partnership">
-    Brand Ambassador Partnership
-  </option>
-
-  <option value="Event Partnership">
-    Event Partnership
-  </option>
-
-  <option value="Other">
-    Something Else
-  </option>
-</select>
+                    <option value="Other">
+                      Something Else
+                    </option>
+                  </select>
 
                 </div>
 
 
                 <!-- BUDGET -->
 
-                <div class="contact-field contact-field-full">
+                <div class="contact-field">
 
                   <label for="budget">
                     BUDGET
@@ -348,27 +320,19 @@
                     name="budget"
                   >
 
-                    <option
-                      value=""
-                      disabled
-                      selected
-                    >
+                    <option value="" disabled selected>
                       Select a range
                     </option>
 
-                    <option value="Under $250">
-                      Under $250
+                    <option value="$300 to $500">
+                      $300–$500
                     </option>
 
-                    <option value="$250–$500">
-                      $250–$500
-                    </option>
-
-                    <option value="$500–$1,000">
+                    <option value="$500 to $1,000">
                       $500–$1,000
                     </option>
 
-                    <option value="$1,000–$2,500">
+                    <option value="$1,000 to $2,500">
                       $1,000–$2,500
                     </option>
 
@@ -376,11 +340,33 @@
                       $2,500+
                     </option>
 
+                    <option value="Hosted stay or trade">
+                      Hosted stay / trade
+                    </option>
+
                     <option value="Not sure yet">
                       Not sure yet
                     </option>
 
                   </select>
+
+                </div>
+
+
+                <!-- DATES -->
+
+                <div class="contact-field">
+
+                  <label for="dates">
+                    DATES
+                  </label>
+
+                  <input
+                    type="text"
+                    id="dates"
+                    name="dates"
+                    placeholder="Event or stay dates (optional)"
+                  >
 
                 </div>
 
@@ -397,7 +383,7 @@
                     id="message"
                     name="message"
                     rows="7"
-                    placeholder="What are you working on? Tell me what you have in mind."
+                    placeholder="What are you working on? Where is it, and what do you want to walk away with?"
                     required
                   ></textarea>
 
@@ -432,15 +418,13 @@
         </div>
 
 
-        <!-- =========================
-             STICKY NOTE
-        ========================== -->
+        <!-- STICKY NOTE -->
 
         <div class="contact-note">
           <span>✦</span>
 
           <p>
-            currently booking new projects
+            now booking 2027
           </p>
         </div>
 
@@ -451,90 +435,70 @@
   </main>
 
 
-   <!-- =========================
-     FOOTER
-========================== -->
+  <!-- FOOTER -->
 
-<footer class="site-footer">
-  <div class="footer-shell">
-    <div class="footer-brand">
-      <span class="footer-script">Vibe with</span>
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <div class="footer-brand">
+        <span class="footer-script">Vibe with</span>
 
-      <strong>SAMMI</strong>
+        <strong>SAMMI</strong>
 
-      <p>you made it to the bottom of the internet.</p>
-    </div>
-
-    <div class="footer-links">
-      <div>
-        <span>EXPLORE</span>
-
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="content.html">My Content</a>
-        <a href="ugc.html">UGC + Brand Work</a>
-        <a href="services.html">Rates + Services</a>
+        <p>you made it to the bottom of the internet.</p>
       </div>
 
-      <div>
-        <span>CONNECT</span>
+      <div class="footer-links">
+        <div>
+          <span>EXPLORE</span>
 
-        <a href="https://www.instagram.com/vibewithsammi">Instagram</a>
-        <a href="https://www.tiktok.com/@vibewithsammii">TikTok</a>
-        <a href="https://www.youtube.com/@vibewithsammi">YouTube</a>
-        <a href="https://www.linkedin.com/in/samantha-o-6384705a/"
-          >LinkedIn</a
-        >
+          <a href="index.html">Home</a>
+          <a href="brand-work.html">Brand Work</a>
+          <a href="content.html">Content</a>
+          <a href="services.html">Work With Me</a>
+          <a href="about.html">About</a>
+          <a href="media-kit.html">Media Kit</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div>
+          <span>CONNECT</span>
+
+          <a href="https://www.instagram.com/vibewithsammi" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.tiktok.com/@vibewithsammii" target="_blank" rel="noopener noreferrer">TikTok</a>
+          <a href="https://www.youtube.com/@vibewithsammi" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://www.linkedin.com/in/sammioyeniyi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+
+        <div>
+          <span>MORE OF ME</span>
+
+          <a href="https://www.sammishotthat.com/" target="_blank" rel="noopener noreferrer">
+            Sammi Shot That
+            <small class="footer-link-note">photography only</small>
+          </a>
+
+          <a href="https://floyecreative.co/" target="_blank" rel="noopener noreferrer">
+            Floyé Creative Co.
+            <small class="footer-link-note">need a website? book my studio</small>
+          </a>
+
+          <a href="https://www.vibewithsammi.com/linktree.html" target="_blank" rel="noopener noreferrer">
+            Linktree
+          </a>
+        </div>
       </div>
 
-      <div>
-        <span>OTHER SITES</span>
+      <div class="footer-bottom">
+        <span>ATLANTA, GA</span>
 
-        <a
-          href="https://floyecreative.co/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Floyé Creative Co.
+        <a href="mailto:hello.vibewithsammi@gmail.com">
+          hello.vibewithsammi@gmail.com
         </a>
 
-        <a
-          href="https://www.sammishotthat.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Sammi Shot That
-        </a>
-
-        <a
-          href="https://www.samoyen.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          UX Portfolio
-        </a>
-
-        <a
-          href="https://www.vibewithsammi.com/linktree.html"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Linktree
-        </a>
+        <span>© 2026 VIBE WITH SAMMI</span>
       </div>
     </div>
-
-    <div class="footer-bottom">
-      <span>ATLANTA, GA</span>
-
-      <a href="mailto:hello.vibewithsammi@gmail.com">
-        hello.vibewithsammi@gmail.com
-      </a>
-
-      <span>© 2026 VIBE WITH SAMMI</span>
-    </div>
-  </div>
-</footer>
+  </footer>
 
 
   <script src="main.js"></script>

@@ -8363,6 +8363,12 @@ p {
   height: 100%;
   object-fit: cover;
 }
+.collab-image img.collab-top {
+  object-position: center 15%;
+}
+.collab-image img.collab-top-small {
+  object-position: center 38%;
+}
 
 .collab-copy {
   display: flex;
@@ -8468,5 +8474,205 @@ p {
 
   .niche-photo {
     min-height: 240px;
+  }
+}
+
+/* =========================================================
+   BRAND WORK v2 — DEC 2026
+   Compact "More collabs" row under the featured bands.
+========================================================= */
+
+.more-collabs-section {
+  padding: var(--section-space) 0;
+  background: var(--white);
+}
+
+.mini-collab-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.mini-collab-card {
+  display: flex;
+  flex-direction: column;
+  color: var(--black);
+  text-decoration: none;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.mini-collab-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 11px 11px 0 var(--black);
+}
+
+.mini-collab-image {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--periwinkle);
+  border-bottom: 2px solid var(--black);
+}
+
+.mini-collab-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mini-collab-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 1.3rem;
+}
+
+.mini-collab-type {
+  padding: 0.35rem 0.55rem;
+  background: var(--yellow);
+  border: 2px solid var(--black);
+  font-size: 0.56rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mini-collab-copy h3 {
+  margin: 0.2rem 0 0;
+  font-size: clamp(1.15rem, 1.7vw, 1.55rem);
+}
+
+.mini-collab-copy p {
+  margin: 0;
+  font-size: 0.8rem;
+}
+
+.mini-collab-copy .work-link {
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+/* Photo crop helpers — reuse on any cropped image */
+.mini-collab-image img.pos-top {
+  object-position: center 20%;
+}
+
+.mini-collab-image img.pos-right {
+  object-position: 80% center;
+}
+
+@media (max-width: 950px) {
+  .mini-collab-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mini-collab-card:last-child {
+    grid-column: 1 / -1;
+    width: min(420px, 100%);
+    justify-self: center;
+  }
+}
+
+@media (max-width: 700px) {
+  .mini-collab-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mini-collab-card:last-child {
+    grid-column: auto;
+    width: 100%;
+  }
+}
+
+/* Video inside a post frame (KEH ad) */
+.ugc-video-frame video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: var(--black);
+}
+
+/* Keep the badge from covering the video controls */
+.ugc-video-frame .ugc-ad-badge {
+  pointer-events: none;
+}
+
+/* Current page inside the Recent Work dropdown */
+.recent-dropdown a.active {
+  background: var(--white);
+}
+/* =========================================================
+   CONTENT v2 — DEC 2026
+========================================================= */
+
+/* "Coming soon" box for empty filter categories */
+.content-empty {
+  width: min(520px, 100%);
+  margin: 0 auto;
+}
+
+.content-empty[hidden] {
+  display: none;
+}
+
+.content-empty p {
+  margin: 0;
+  padding: 1.5rem;
+  font-size: 0.85rem;
+}
+
+/* MEDIA KIT v2 DEC 2026 */
+
+/* Platform row sits under the stats window */
+.media-stats-platforms {
+  margin-top: 1.5rem;
+  background: var(--white);
+}
+
+/* Three content pillars, image on top */
+.pillar-grid-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.pillar-grid-three .pillar-card {
+  grid-template-columns: 1fr;
+  grid-template-rows: auto 1fr;
+}
+
+.pillar-grid-three .pillar-image {
+  height: 240px;
+  min-height: 0;
+  border-right: 0;
+  border-bottom: 2px solid var(--black);
+}
+
+.pillar-grid-three .pillar-copy {
+  min-height: 200px;
+}
+
+/* Highlights labels in yellow */
+.media-partnership-item span {
+  color: var(--yellow);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+/* Highlights names: keep long words whole */
+.media-partnership-item strong {
+  font-size: clamp(0.85rem, 1.05vw, 1.15rem);
+  overflow-wrap: normal;
+  hyphens: none;
+}
+@media (max-width: 950px) {
+  .pillar-grid-three {
+    grid-template-columns: 1fr;
+  }
+
+  .pillar-grid-three .pillar-image {
+    height: 300px;
   }
 }

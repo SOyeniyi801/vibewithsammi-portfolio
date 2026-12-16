@@ -1,3 +1,6 @@
 {
-    "cleanUrls": true
-  }
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/ugc.html", "destination": "/brand-work.html", "permanent": true }
+  ]
+}
