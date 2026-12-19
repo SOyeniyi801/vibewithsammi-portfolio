@@ -236,81 +236,153 @@
 
     .socials a[aria-label="YouTube"] img { width: 26px; }
 
-    /* ========================================
-   TEMP: CULTURECON GALLERY
-   DELETE THIS WHOLE BLOCK AFTER CULTURECON
-   ======================================== */
+    /* SAVE HINT (iPhone only, shown by script) */
+    .save-hint {
+      max-width: 330px;
+      margin: -.6rem auto 1.35rem;
+      font-size: .74rem;
+      font-weight: 700;
+      line-height: 1.45;
+    }
 
-.culturecon-gallery {
-  margin-top: 2.5rem;
-}
+    .save-hint[hidden] { display: none; }
 
-.culturecon-window {
-  overflow: hidden;
-  background: var(--cream);
-  border: 3px solid var(--black);
-  border-radius: 12px;
-  box-shadow: 7px 7px 0 var(--black);
-}
+    /* SWAP INFO */
+    .swap {
+      width: min(100%, 360px);
+      margin: 0 auto 1.6rem;
+      text-align: left;
+    }
 
-.culturecon-window-bar {
-  min-height: 40px;
-  padding: .55rem .85rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  background: var(--yellow);
-  border-bottom: 3px solid var(--black);
-  font-size: .72rem;
-  font-weight: 800;
-}
+    .swap summary {
+      min-height: 48px;
+      padding: .7rem 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: .5rem;
+      background: var(--white);
+      border: 3px solid var(--black);
+      border-radius: 8px;
+      box-shadow: 5px 5px 0 var(--black);
+      font-weight: 800;
+      font-size: .85rem;
+      cursor: pointer;
+      list-style: none;
+    }
 
-.culturecon-content {
-  padding: clamp(1.5rem, 5vw, 2.5rem);
-  text-align: center;
-}
+    .swap summary::-webkit-details-marker { display: none; }
 
-.culturecon-content h2 {
-  margin-bottom: .7rem;
-  font-size: clamp(2rem, 8vw, 3.4rem);
-  line-height: .95;
-}
+    .swap[open] summary {
+      background: var(--cream);
+      box-shadow: 2px 2px 0 var(--black);
+      transform: translate(3px, 3px);
+    }
 
-.culturecon-content p {
-  max-width: 470px;
-  margin: 0 auto 1.4rem;
-  font-size: .86rem;
-  font-weight: 600;
-  line-height: 1.55;
-}
+    .swap form {
+      display: grid;
+      gap: .7rem;
+      margin-top: 1rem;
+    }
 
-.culturecon-button {
-  width: min(100%, 360px);
-  min-height: 54px;
-  margin: 0 auto;
-  padding: .85rem 1.2rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--blue);
-  border: 3px solid var(--black);
-  border-radius: 8px;
-  box-shadow: 5px 5px 0 var(--black);
-  color: var(--white);
-  font-size: .78rem;
-  font-weight: 800;
-  letter-spacing: .04em;
-  text-decoration: none;
-  transition: transform 160ms ease, box-shadow 160ms ease;
-}
+    .swap label {
+      font-size: .64rem;
+      font-weight: 800;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
 
-.culturecon-button:hover {
-  transform: translate(3px, 3px);
-  box-shadow: 2px 2px 0 var(--black);
-}
+    .swap input {
+      width: 100%;
+      min-height: 46px;
+      margin-top: .3rem;
+      padding: .7rem .85rem;
+      background: var(--cream);
+      border: 2px solid var(--black);
+      border-radius: 6px;
+      font-family: var(--body);
+      font-size: 16px;
+    }
 
-/* END TEMP: CULTURECON GALLERY */
+    .swap button {
+      min-height: 48px;
+      background: var(--yellow);
+      border: 3px solid var(--black);
+      border-radius: 8px;
+      box-shadow: 4px 4px 0 var(--black);
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    /* SPOTLIGHT: swap this block per event */
+    .spotlight {
+      margin-top: 2.5rem;
+    }
+
+    .spotlight-window {
+      overflow: hidden;
+      background: var(--cream);
+      border: 3px solid var(--black);
+      border-radius: 12px;
+      box-shadow: 7px 7px 0 var(--black);
+    }
+
+    .spotlight-bar {
+      min-height: 40px;
+      padding: .55rem .85rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      background: var(--yellow);
+      border-bottom: 3px solid var(--black);
+      font-size: .72rem;
+      font-weight: 800;
+    }
+
+    .spotlight-content {
+      padding: clamp(1.5rem, 5vw, 2.5rem);
+      text-align: center;
+    }
+
+    .spotlight-content h2 {
+      margin-bottom: .7rem;
+      font-size: clamp(2rem, 8vw, 3.4rem);
+      line-height: .95;
+    }
+
+    .spotlight-content p {
+      max-width: 470px;
+      margin: 0 auto 1.4rem;
+      font-size: .86rem;
+      font-weight: 600;
+      line-height: 1.55;
+    }
+
+    .spotlight-button {
+      width: min(100%, 360px);
+      min-height: 54px;
+      margin: 0 auto;
+      padding: .85rem 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--blue);
+      border: 3px solid var(--black);
+      border-radius: 8px;
+      box-shadow: 5px 5px 0 var(--black);
+      color: var(--white);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .04em;
+      text-decoration: none;
+      transition: transform 160ms ease, box-shadow 160ms ease;
+    }
+
+    .spotlight-button:hover {
+      transform: translate(3px, 3px);
+      box-shadow: 2px 2px 0 var(--black);
+    }
 
     /* ROUTING / FOLDERS */
     .needs-section {
@@ -480,13 +552,43 @@
 
         <span class="eyebrow">USER PROFILE</span>
         <h1 id="sammi-name">SAMMI</h1>
-        <p class="title">Creative Entrepreneur</p>
+        <p class="title">Photographer · Designer · Creator</p>
         <p class="tagline">I make cool things on and off the internet.</p>
 
         <button class="save-contact" id="saveContact" type="button">
           <span aria-hidden="true">＋</span>
           SAVE TO CONTACTS
         </button>
+
+        <p class="save-hint" id="saveHint" hidden>
+          On iPhone, tap <strong>Create New Contact</strong> at the bottom
+          of the next screen, not the ✓ up top.
+        </p>
+
+        <details class="swap">
+          <summary>↔ SWAP INFO WITH ME</summary>
+
+          <form action="https://formspree.io/f/xwlprzen" method="POST">
+            <label>
+              Your name
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+
+            <label>
+              Email or IG
+              <input type="text" name="contact" required />
+            </label>
+
+            <label>
+              Where we met
+              <input type="text" name="met_at" placeholder="Optional" />
+            </label>
+
+            <input type="hidden" name="_subject" value="New connect page swap" />
+
+            <button type="submit">SEND</button>
+          </form>
+        </details>
 
         <div class="contact-lines">
           <a href="mailto:hello.vibewithsammi@gmail.com">hello.vibewithsammi@gmail.com</a>
@@ -503,42 +605,88 @@
           <a href="https://www.youtube.com/@vibewithsammi" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
             <img src="assets/icons/youtube.svg" alt="" />
           </a>
-          <a href="https://www.linkedin.com/in/samantha-o-6384705a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <a href="https://www.linkedin.com/in/sammioyeniyi" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <img src="assets/icons/linkedin.svg" alt="" />
           </a>
         </nav>
       </div>
     </section>
 
-    <!-- TEMP: CULTURECON GALLERY — REMOVE AFTER OCT 2026 -->
-<!-- <section class="culturecon-gallery" aria-labelledby="culturecon-title">
-  <div class="culturecon-window">
-    <div class="culturecon-window-bar">
-      <span>culturecon_photos.exe</span>
-      <span aria-hidden="true">📸</span>
-    </div>
+    <!-- SPOTLIGHT
+         Swap this block based on where you are.
+         Copy one of the templates below over it, or comment it out
+         if you have nothing to feature. -->
 
-    <div class="culturecon-content">
-      <span class="eyebrow">CULTURECON NYC 2026</span>
+    <section class="spotlight" aria-labelledby="spotlight-title">
+      <div class="spotlight-window">
+        <div class="spotlight-bar">
+          <span>right_now.exe</span>
+          <span aria-hidden="true">✦</span>
+        </div>
 
-      <h2 id="culturecon-title">DID I SNAP YOU?</h2>
+        <div class="spotlight-content">
+          <span class="eyebrow">CAM KIRK NIGHT SCHOOL</span>
 
-      <p>
-        Day 1 & 2 photos are now live. Browse the gallery, find your photo, and flex. Don’t forget to tag me @vibewithsammi 📸
-      </p>
+          <h2 id="spotlight-title">CATCH THE FINALS</h2>
 
-      <a
-        class="culturecon-button"
-        href="https://floyecreativeco.pixieset.com/culturecon2026/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        VIEW CULTURECON PHOTOS →
-      </a>
-    </div>
-  </div>
-</section> -->
-<!-- END TEMP: CULTURECON GALLERY -->
+          <p>
+            I made the finals of Cam Kirk Night School. Watch how it went.
+          </p>
+
+          <a
+            class="spotlight-button"
+            href="https://www.youtube.com/watch?v=Qq0_uA3ZSvU"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WATCH THE VIDEO →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEMPLATE PHOTO EVENT
+    <section class="spotlight" aria-labelledby="spotlight-title">
+      <div class="spotlight-window">
+        <div class="spotlight-bar">
+          <span>event_photos.exe</span>
+          <span aria-hidden="true">📸</span>
+        </div>
+        <div class="spotlight-content">
+          <span class="eyebrow">EVENT NAME 2027</span>
+          <h2 id="spotlight-title">DID I SNAP YOU?</h2>
+          <p>
+            Photos are live. Find yours and tag me @vibewithsammi 📸
+          </p>
+          <a class="spotlight-button" href="GALLERY LINK" target="_blank" rel="noopener noreferrer">
+            VIEW THE PHOTOS →
+          </a>
+        </div>
+      </div>
+    </section>
+    END TEMPLATE PHOTO EVENT -->
+
+    <!-- TEMPLATE TECH EVENT
+    <section class="spotlight" aria-labelledby="spotlight-title">
+      <div class="spotlight-window">
+        <div class="spotlight-bar">
+          <span>resume.pdf</span>
+          <span aria-hidden="true">💼</span>
+        </div>
+        <div class="spotlight-content">
+          <span class="eyebrow">DESIGN + TECH</span>
+          <h2 id="spotlight-title">HIRING?</h2>
+          <p>
+            Product and UX designer with a background in apps engineering.
+            Here's my portfolio and resume.
+          </p>
+          <a class="spotlight-button" href="https://samoyen.com" target="_blank" rel="noopener noreferrer">
+            SEE MY PORTFOLIO →
+          </a>
+        </div>
+      </div>
+    </section>
+    END TEMPLATE TECH EVENT -->
 
     <section class="needs-section" aria-labelledby="needs-title">
       <div class="needs-heading">
@@ -594,11 +742,17 @@
   </main>
 
   <script>
+    // Show the save tip on iPhone and iPad only
+    if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
+      document.getElementById("saveHint").hidden = false;
+    }
+
     const contact = {
       firstName: "Sammi",
       lastName: "Oyeniyi",
       organization: "Vibe With Sammi",
-      title: "Creative Entrepreneur",
+      title: "Photographer · Designer · Creator",
+      instagram: "https://www.instagram.com/vibewithsammi",
       email: "hello.vibewithsammi@gmail.com",
       website: "https://www.vibewithsammi.com",
       photo: "assets/images/avatar.png"
@@ -661,6 +815,8 @@
             `EMAIL;TYPE=INTERNET:${contact.email}`,
   
             `URL:${contact.website}`,
+
+            `X-SOCIALPROFILE;TYPE=instagram:${contact.instagram}`,
   
             // Embedded contact photo
             `PHOTO;ENCODING=b;TYPE=JPEG:${photoBase64}`,
