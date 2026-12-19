@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="https://vibewithsammi-linktree.vercel.app/favicon.png" />
     <title>Vibe With Sammi Linktree</title>
+    <meta
+      name="description"
+      content="Sammi Oyeniyi, Atlanta photographer and creator. Book photo and video content, on-camera coverage and travel partnerships."
+    />
 
     <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -20,7 +24,7 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
 
-    <!-- Google tag (gtag.js) -->
+    <!-- Google tag -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6ZRJ0PF7Z5"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,6 +38,7 @@
       :root {
         --blue: #2874e4;
         --yellow: #fff3b0;
+        --yellow-bright: #f8c944;
         --black: #121212;
         --white: #ffffff;
         --shadow: 7px 7px 0 var(--black);
@@ -70,7 +75,7 @@
 
       .profile {
         text-align: center;
-        margin-bottom: 38px;
+        margin-bottom: 34px;
       }
 
       .avatar-wrap {
@@ -110,41 +115,47 @@
       }
 
       .tagline {
-        margin: 13px 0 19px;
+        margin: 13px 0 16px;
+        line-height: 1.5;
         color: var(--white);
         font-size: 0.95rem;
         font-weight: 600;
         letter-spacing: 0.04em;
       }
 
-      .socials {
-        display: flex;
-        justify-content: center;
-        gap: 11px;
-        flex-wrap: wrap;
+      .status {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 14px;
+        background: var(--black);
+        color: var(--yellow);
+        border-radius: var(--radius);
+        font-size: 0.7rem;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
       }
 
-      .social-link {
-        display: grid;
-        place-items: center;
-        width: 43px;
-        height: 43px;
-        background: var(--yellow);
-        border: 2px solid var(--black);
+      .status-dot {
+        width: 8px;
+        height: 8px;
+        background: #3fd16d;
         border-radius: 50%;
-        box-shadow: 4px 4px 0 var(--black);
-        text-decoration: none;
-        font-size: 1.1rem;
-        transition:
-          transform 160ms ease,
-          box-shadow 160ms ease,
-          background 160ms ease;
       }
 
-      .social-link:hover {
-        transform: translate(2px, 2px) rotate(-4deg);
-        box-shadow: 2px 2px 0 var(--black);
-        background: var(--white);
+      /* SECTION LABELS */
+
+      .section-label {
+        margin: 0 0 14px;
+        color: var(--white);
+        font-family: "Chango", display;
+        font-size: clamp(1.1rem, 3.6vw, 1.4rem);
+        line-height: 1;
+      }
+
+      .block {
+        margin-bottom: 38px;
       }
 
       /* LINKS */
@@ -186,6 +197,19 @@
       .link-button:active {
         transform: translate(7px, 7px);
         box-shadow: 0 0 0 var(--black);
+      }
+
+      /* Main booking buttons stand out */
+      .link-button.primary {
+        background: var(--yellow-bright);
+      }
+
+      .link-button.primary .link-icon {
+        background: var(--black);
+      }
+
+      .link-button.primary .link-title {
+        font-size: 1.15rem;
       }
 
       .link-icon {
@@ -242,74 +266,94 @@
         transform: translateX(4px) rotate(-10deg);
       }
 
-      /* LITTLE DECORATIVE STAR */
+      /* VIDEO */
 
-      .star {
-        position: fixed;
-        color: var(--yellow);
-        font-size: clamp(40px, 8vw, 80px);
-        font-weight: 800;
-        pointer-events: none;
-        -webkit-user-select:none;
-        user-select: none;
-        opacity: 0.95;
+      .video-frame {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+
+        padding: 6px;
+
+        background: var(--yellow);
+        border: 3px solid var(--black);
+        border-radius: 22px;
+
+        box-shadow: var(--shadow);
+
+        overflow: hidden;
       }
 
-      .star-one {
-        top: 7%;
-        left: 7%;
-        transform: rotate(-12deg);
+      .video-frame iframe {
+        display: block;
+
+        width: 100%;
+        height: 100%;
+
+        border: 0;
+        border-radius: 14px;
       }
 
-      .star-two {
-        bottom: 8%;
-        right: 7%;
-        transform: rotate(13deg);
+      /* SOCIALS */
+
+      .socials {
+        display: flex;
+        justify-content: center;
+        gap: 11px;
+        flex-wrap: wrap;
       }
-      /* LATEST VLOG */
 
-.latest-vlog {
-  margin-bottom: 28px;
-}
+      .social-link {
+        display: grid;
+        place-items: center;
+        width: 43px;
+        height: 43px;
+        background: var(--yellow);
+        border: 2px solid var(--black);
+        border-radius: 50%;
+        box-shadow: 4px 4px 0 var(--black);
+        text-decoration: none;
+        font-size: 1.1rem;
+        transition:
+          transform 160ms ease,
+          box-shadow 160ms ease,
+          background 160ms ease;
+      }
 
-.latest-vlog-heading {
-  margin-bottom: 12px;
-}
+      .social-link:hover {
+        transform: translate(2px, 2px) rotate(-4deg);
+        box-shadow: 2px 2px 0 var(--black);
+        background: var(--white);
+      }
 
-.latest-vlog-heading p {
-  margin: 0;
+      .profile .socials {
+        margin-bottom: 18px;
+      }
 
-  color: var(--white);
+      /* OTHER STUFF: smaller buttons */
 
-  font-family: "Chango", display;
-  font-size: clamp(1.25rem, 4vw, 1.75rem);
-  line-height: 1;
-}
+      .links-small {
+        gap: 12px;
+      }
 
-.latest-vlog-video {
-  width: 100%;
-  aspect-ratio: 16 / 9;
+      .links-small .link-button {
+        min-height: 60px;
+        padding: 10px 22px 10px 12px;
+        box-shadow: 4px 4px 0 var(--black);
+      }
 
-  padding: 6px;
+      .links-small .link-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 0.85rem;
+      }
 
-  background: var(--yellow);
-  border: 3px solid var(--black);
-  border-radius: 22px;
+      .links-small .link-title {
+        font-size: 0.92rem;
+      }
 
-  box-shadow: var(--shadow);
-
-  overflow: hidden;
-}
-
-.latest-vlog-video iframe {
-  display: block;
-
-  width: 100%;
-  height: 100%;
-
-  border: 0;
-  border-radius: 14px;
-}
+      .links-small .link-description {
+        font-size: 0.72rem;
+      }
 
       /* FOOTER */
 
@@ -324,11 +368,6 @@
       footer a {
         text-decoration-thickness: 1px;
         text-underline-offset: 3px;
-      }
-
-      .footer-container {
-        display: flex;
-        flex-direction: column;
       }
 
       @media (max-width: 520px) {
@@ -355,9 +394,6 @@
           font-size: 0.74rem;
         }
 
-        .star {
-          opacity: 0.35;
-        }
       }
 
       @media (prefers-reduced-motion: reduce) {
@@ -372,35 +408,20 @@
   </head>
 
   <body>
-    <div class="star star-one">✱</div>
-    <div class="star star-two">✱</div>
-
     <main class="page">
+
+      <!-- PROFILE -->
+
       <header class="profile">
-        <!--
-        Put your GIF in the same folder as this file
-        and name it avatar.gif,
-        OR replace the src with its URL.
-      -->
         <div class="avatar-wrap">
-          <img class="avatar" src="assets/avatar.gif" alt="Sammi Oyeniyi Avatar" />
+          <img class="avatar" src="assets/avatar.gif" alt="Sammi Oyeniyi" />
         </div>
 
         <h1 class="name">Sammi Oyeniyi</h1>
 
-        <p class="tagline">designer . storyteller . creative</p>
+        <p class="tagline">photographer · designer · creator<br />📍 Atlanta</p>
 
-        <nav class="socials" aria-label="Social media">
-          <a
-            class="social-link"
-            href="https://www.tiktok.com/@vibewithsammii"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="TikTok"
-          >
-            <i class="fa-brands fa-tiktok"></i>
-          </a>
-
+        <nav class="socials" aria-label="Social media links">
           <a
             class="social-link"
             href="https://www.instagram.com/vibewithsammi"
@@ -413,7 +434,27 @@
 
           <a
             class="social-link"
-            href="https://www.linkedin.com/in/samantha-o-6384705a/"
+            href="https://www.tiktok.com/@vibewithsammii"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok"
+          >
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+
+          <a
+            class="social-link"
+            href="https://www.youtube.com/@vibewithsammi"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+          >
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+
+          <a
+            class="social-link"
+            href="https://www.linkedin.com/in/sammioyeniyi"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
@@ -430,157 +471,207 @@
           >
             <i class="fa-brands fa-threads"></i>
           </a>
-          <a
-            class="social-link"
-            href="https://www.youtube.com/@vibewithsammi"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Youtube"
-          >
-            <i class="fa-brands fa-youtube"></i>
-          </a>
         </nav>
+
+        <span class="status">
+          <span class="status-dot"></span>
+          now booking for 2027
+        </span>
       </header>
 
-    </header>
 
-   
-    <section class="latest-vlog">
-      <div class="latest-vlog-heading">
-        <p>Watch my latest vlog</p>
-      </div>
-    
-      <div class="latest-vlog-video">
-        <iframe
-          src="https://www.youtube.com/embed/Qq0_uA3ZSvU?si=xNscmrtgWEXOsv5d"
-          title="Latest Vibe With Sammi Vlog"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen
-        ></iframe>
-      </div>
-    </section>    
+      <!-- WHAT DO YOU NEED -->
 
-      <section class="links" aria-label="Links">
+      <section class="block" aria-label="What do you need">
+        <p class="section-label">what do you need?</p>
 
-       <a
-        class="link-button"
-        href="https://www.sammishotthat.com/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <span class="link-icon">
-          <i class="fa-solid fa-camera"></i>
-        </span>
+        <div class="links">
+          <a class="link-button primary" href="https://www.vibewithsammi.com/services.html">
+            <span class="link-icon">
+              <i class="fa-solid fa-video"></i>
+            </span>
 
-        <span class="link-content">
-          <span class="link-title">Photography</span>
-          <span class="link-description">events, festivals + concerts</span>
-        </span>
+            <span class="link-content">
+              <span class="link-title">Brand Content</span>
+              <span class="link-description">collabs, on-camera, travel + hospitality</span>
+            </span>
 
-        <i class="fa-solid fa-arrow-right arrow"></i>
-      </a>
+            <i class="fa-solid fa-arrow-right arrow"></i>
+          </a>
 
-        <a
-          class="link-button"
-          href="https://floyecreative.co/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <span class="link-icon">
-            <i class="fa-solid fa-seedling"></i>
-          </span>
+          <a
+            class="link-button primary"
+            href="https://www.sammishotthat.com/book"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="link-icon">
+              <i class="fa-solid fa-camera"></i>
+            </span>
 
-          <span class="link-content">
-            <span class="link-title">Floye Creative Co.</span>
-            <span class="link-description">websites, video editing, experience audits </span>
-          </span>
+            <span class="link-content">
+              <span class="link-title">Photography</span>
+              <span class="link-description">events, concerts + more</span>
+            </span>
 
-          <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
-        </a>
+            <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+          </a>
 
-        <a
-          class="link-button"
-          href="https://samoyen.com"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <span class="link-icon">
-            <i class="fa-solid fa-arrow-pointer"></i>
-          </span>
+          <a
+            class="link-button primary"
+            href="https://www.floyecreative.co/contact"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="link-icon">
+              <i class="fa-solid fa-laptop-code"></i>
+            </span>
 
-          <span class="link-content">
-            <span class="link-title">Professional Portfolio</span>
-            <span class="link-description">ux + product design</span>
-          </span>
+            <span class="link-content">
+              <span class="link-title">Websites + Video Editing</span>
+              <span class="link-description">build, edit + audit</span>
+            </span>
 
-          <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
-        </a>
-
-        <a
-          class="link-button"
-          href="https://www.vibewithsammi.com/media-kit.html"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <span class="link-icon">
-            <i class="fa-solid fa-file-lines"></i>
-          </span>
-
-          <span class="link-content">
-            <span class="link-title">Media Kit</span>
-            <span class="link-description">collabs + partnerships</span>
-          </span>
-
-          <i class="fa-solid fa-arrow-right arrow"></i>
-        </a>
-
-       
-      
-
-        <a
-          class="link-button"
-          href="https://www.jotform.com/?partner=vibewithsammi"
-          target="_blank"
-          rel="sponsored noopener noreferrer"
-        >
-          <span class="link-icon">
-            <i class="fa-solid fa-bolt"></i>
-          </span>
-
-          <span class="link-content">
-            <span class="link-title">Try Jotform Yourself</span>
-            <span class="link-description">forms + business tools</span>
-          </span>
-
-          <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
-        </a>
-        <a
-  class="link-button"
-  href="https://share.uppbeat.io/e50lhm7ngyfq"
-  target="_blank"
-  rel="sponsored noopener noreferrer"
->
-  <span class="link-icon">
-    <i class="fa-solid fa-music"></i>
-  </span>
-
-  <span class="link-content">
-    <span class="link-title">Need Music for Your Vlogs?</span>
-    <span class="link-description">try Uppbeat for music + sound effects</span>
-  </span>
-
-  <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
-</a>
+            <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+          </a>
+        </div>
       </section>
 
-      <footer>
-        <div class="footer-container">
-          <a target="_blank" href="mailto:hello.vibewithsammi@gmail.com "
-            >Let's Chat</a
-          >
+
+      <!-- CAM KIRK VIDEO -->
+
+      <section class="block" aria-label="Cam Kirk Night School video">
+        <p class="section-label">watch me at night school</p>
+
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/Qq0_uA3ZSvU"
+            title="Cam Kirk Night School finals"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
         </div>
+      </section>
+
+
+      <!-- SEE MY WORK -->
+
+      <section class="block" aria-label="See my work">
+        <p class="section-label">see my work</p>
+
+        <div class="links">
+          <a
+            class="link-button"
+            href="https://www.sammishotthat.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="link-icon">
+              <i class="fa-solid fa-camera"></i>
+            </span>
+
+            <span class="link-content">
+              <span class="link-title">Photo Portfolio</span>
+              <span class="link-description">Sammi Shot That</span>
+            </span>
+
+            <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+          </a>
+
+          <a class="link-button" href="https://www.vibewithsammi.com/brand-work.html">
+            <span class="link-icon">
+              <i class="fa-solid fa-briefcase"></i>
+            </span>
+
+            <span class="link-content">
+              <span class="link-title">Brand Work</span>
+              <span class="link-description">KEH, RenderATL, Jotform + more</span>
+            </span>
+
+            <i class="fa-solid fa-arrow-right arrow"></i>
+          </a>
+
+          <a class="link-button" href="https://www.vibewithsammi.com/content.html">
+            <span class="link-icon">
+              <i class="fa-solid fa-play"></i>
+            </span>
+
+            <span class="link-content">
+              <span class="link-title">My Content</span>
+              <span class="link-description">BTS, tutorials + lifestyle</span>
+            </span>
+
+            <i class="fa-solid fa-arrow-right arrow"></i>
+          </a>
+
+          <a class="link-button" href="https://www.vibewithsammi.com/media-kit.html">
+            <span class="link-icon">
+              <i class="fa-solid fa-file-lines"></i>
+            </span>
+
+            <span class="link-content">
+              <span class="link-title">Media Kit</span>
+              <span class="link-description">stats, past work + brands</span>
+            </span>
+
+            <i class="fa-solid fa-arrow-right arrow"></i>
+          </a>
+
+        </div>
+      </section>
+
+
+      <!-- OTHER STUFF -->
+
+      <section class="block" aria-label="Other links">
+        <p class="section-label">other stuff</p>
+
+        <div class="links links-small">
+          <a
+            class="link-button"
+            href="https://www.jotform.com/?partner=vibewithsammi"
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+          >
+            <span class="link-icon">
+              <i class="fa-solid fa-bolt"></i>
+            </span>
+
+            <span class="link-content">
+              <span class="link-title">Try Jotform</span>
+              <span class="link-description">forms + business tools</span>
+            </span>
+
+            <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+          </a>
+
+          <a
+            class="link-button"
+            href="https://share.uppbeat.io/e50lhm7ngyfq"
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+          >
+            <span class="link-icon">
+              <i class="fa-solid fa-music"></i>
+            </span>
+
+            <span class="link-content">
+              <span class="link-title">Uppbeat</span>
+              <span class="link-description">music + sound effects for your videos</span>
+            </span>
+
+            <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+          </a>
+        </div>
+      </section>
+
+
+      <!-- FOOTER -->
+
+      <footer>
+        <a href="mailto:hello.vibewithsammi@gmail.com">hello.vibewithsammi@gmail.com</a>
       </footer>
     </main>
   </body>
