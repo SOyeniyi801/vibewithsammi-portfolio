@@ -1,6 +1,7 @@
 {
   "cleanUrls": true,
   "redirects": [
-    { "source": "/ugc.html", "destination": "/brand-work.html", "permanent": true }
+    { "source": "/ugc", "destination": "/brand-work", "permanent": true },
+    { "source": "/photography", "destination": "https://www.sammishotthat.com/", "permanent": true }
   ]
 }
