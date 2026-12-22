@@ -37,6 +37,12 @@
       const GA_ID = "G-6ZRJ0PF7Z5"; // your GA4 measurement ID, starts with G-
       // =========================
       const CLOSES = new Date("2026-12-31T00:00:00-05:00"); // right after 11:59 PM ET on Dec 30
+      const OPENS = new Date("2026-12-26T00:00:00-05:00"); // page opens Saturday, Dec 26 at midnight ET
+      // Shows "coming soon" until OPENS. Add ?preview=1 to the link to see the real page early.
+      if (Date.now() < OPENS && !new URLSearchParams(location.search).has("preview")) {
+        document.documentElement.classList.add("soon");
+        document.title = "Coming soon | Sammi Oyeniyi";
+      }
     </script>
     <style>
       html {
@@ -47,6 +53,10 @@
         background: #fff8e3;
       }
       [hidden] {
+        display: none !important;
+      }
+      html.soon #page,
+      html:not(.soon) #soon {
         display: none !important;
       }
       a {
@@ -74,7 +84,25 @@
     </style>
   </head>
   <body>
+    <main
+      id="soon"
+      style="box-sizing: border-box; min-height: 100vh; min-height: 100svh; padding: 32px 20px; display: flex; align-items: center; justify-content: center; background: #a9b4ff; color: #111; font-family: Manrope, system-ui, sans-serif; font-size: 18px; line-height: 1.55; font-weight: 500"
+    >
+      <div style="width: 100%; max-width: 560px; border: 2px solid #111; border-radius: 12px; overflow: hidden; background: #fff8e3; box-shadow: 8px 8px 0 #111">
+        <div style="padding: 8px 14px; background: #1f3bff; color: #fff; border-bottom: 2px solid #111; font-family: Pixelify Sans, monospace; font-size: 18px">coming_soon.exe</div>
+        <div style="padding: 40px clamp(20px, 6vw, 40px) 44px; display: flex; flex-direction: column; gap: 20px">
+          <h1 style="margin: 0; font-family: Chango, Arial Black, sans-serif; font-weight: 400; font-size: clamp(30px, 8vw, 46px); line-height: 1.1">COMING<br />SOON</h1>
+          <p style="margin: 0">I’ve got something for y’all. Come back Saturday, December 26.</p>
+          <p style="margin: 0; font-weight: 800">Follow me so you don’t miss it</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px">
+            <a href="https://www.instagram.com/vibewithsammi/" target="_blank" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 20px; background: #ffe27a; color: #111; border: 2px solid #111; border-radius: 10px; font-weight: 800; text-decoration: none">@vibewithsammi</a>
+            <a href="https://www.instagram.com/sammishotthat/" target="_blank" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 20px; background: #ffe27a; color: #111; border: 2px solid #111; border-radius: 10px; font-weight: 800; text-decoration: none">@sammishotthat</a>
+          </div>
+        </div>
+      </div>
+    </main>
     <div
+      id="page"
       style="
         font-family: Manrope, system-ui, sans-serif;
         font-size: 17px;
